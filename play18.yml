@@ -1,0 +1,14 @@
+---
+- name: Demonstrate lineinfile module
+  hosts: localhost
+  vars_files:
+    - vars/file.yml
+  
+
+  tasks:
+    - name: print vars 
+      debug:
+        msg: "my city is {{city}},country is {{country}} and my state is {{state}}"
+         
+
+...

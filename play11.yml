@@ -1,0 +1,17 @@
+---
+- name: Demonstrate lineinfile module
+  hosts: localhost
+  become: true
+  remote_user: ansible
+  become_user: root
+  gather_facts: false
+
+  tasks:
+    - name: Task to edit /home/ansible/names.txt
+      ansible.builtin.lineinfile:
+        path: /home/ansible/names.txt
+        insertafter: '^abhishek'
+        line: 'keerthi'
+        backup: yes   
+
+...

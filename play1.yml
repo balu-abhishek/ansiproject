@@ -1,0 +1,15 @@
+---
+- name: My First Playbook
+  hosts: localhost
+  become: true
+  gather_facts: false
+  become_user: root
+  tasks:
+   - name: create user
+     ansible.builtin.user:
+       name: abhi-user
+       password: $6$samesalt$zBhvJfA1cjXVI4rRzo0t9xnffiVl0T40EoAZibZbXA2Y5Zt42PVlXWqiRedSVnSmLnpxS6LdpAWCS6x2unwwh1
+       comment: "This is service account for sap Admin"
+       state: present
+       #state: absent
+...       

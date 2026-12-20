@@ -1,0 +1,17 @@
+---
+- name: Demonstrate lineinfile module
+  hosts: localhost
+  become: true
+  remote_user: ansible
+  become_user: root
+  vars:
+    class: Ansible 
+    student: Abhishek
+
+  tasks:
+    - name: debug
+      ansible.builtin.debug:
+        msg: "{{student}} attending {{class}} class "
+
+
+... 
