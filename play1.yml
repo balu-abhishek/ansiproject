@@ -1,6 +1,6 @@
 ---
 - name: My First Playbook
-  hosts: all
+  hosts: web 
   become: true
   gather_facts: false
   tasks:
