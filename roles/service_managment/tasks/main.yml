@@ -1,0 +1,12 @@
+#SPDX-License-Identifier: MIT-0
+# tasks file for roles/service_managment
+---
+- name: Schedule weekly bind-utils patching
+  ansible.builtin.cron:
+    name: "Weekly bind-utils patching"
+    minute: "{{ cron_minute }}"
+    hour: "{{ cron_hour }}"
+    day: "*"
+    month: "*"
+    weekday: "{{ cron_weekday }}"
+    job: "dnf upgrade -y {{ package_name }}"

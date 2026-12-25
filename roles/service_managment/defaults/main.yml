@@ -1,0 +1,10 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for roles/service_managment
+package_name: bind-utils
+package_state: latest
+cron_package: cronie
+cron_service: crond
+cron_minute: "0"
+cron_hour: "0"
+cron_weekday: "6"
